@@ -59,5 +59,3 @@
 ✨ *"Quality isn’t just about finding bugs, it’s about preventing them and ensuring trust in every release."*
 
 ---
-
-Would you like me to also **add GitHub stats (contribution graph, top languages, streak badges)** so it looks visually engaging for recruiters browsing your profile?
