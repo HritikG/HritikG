@@ -50,9 +50,8 @@
 
 ## 📫 Connect with Me
 
-* 📧 Email: [hritikgarg9667@gmail.com](mailto:13hritik@gmail.com)
+* 📧 Email: [13hritik@gmail.com](mailto:13hritik@gmail.com)
 * 📱 Contact: +91 9667539051
-* 🔗 [LinkedIn](https://www.linkedin.com/in/hritik-garg/)
 * 💻 [GitHub](https://github.com/HritikG)
 
 ---
