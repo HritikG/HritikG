@@ -29,7 +29,7 @@
   <text x="36" y="152" class="ok">✓</text>
   <text x="62" y="152" class="tag">api     </text>
   <text x="150" y="152" class="dim">›</text>
-  <text x="170" y="152" class="txt">666 tests across rental-application &amp; tenant-screening flows</text></g><g class="row" style="animation-delay:2.05s">
+  <text x="170" y="152" class="txt">600+ tests across rental-application &amp; tenant-screening flows</text></g><g class="row" style="animation-delay:2.05s">
   <text x="36" y="182" class="ok">✓</text>
   <text x="62" y="182" class="tag">perf    </text>
   <text x="150" y="182" class="dim">›</text>
@@ -37,11 +37,11 @@
   <text x="36" y="212" class="ok">✓</text>
   <text x="62" y="212" class="tag">perf    </text>
   <text x="150" y="212" class="dim">›</text>
-  <text x="170" y="212" class="txt">capacity found: 8.96 req/s over 27,537 requests</text></g><g class="row" style="animation-delay:2.95s">
+  <text x="170" y="212" class="txt">capacity found: 8.96 req/s over 27,000+ requests</text></g><g class="row" style="animation-delay:2.95s">
   <text x="36" y="242" class="ok">✓</text>
   <text x="62" y="242" class="tag">ai      </text>
   <text x="150" y="242" class="dim">›</text>
-  <text x="170" y="242" class="txt">TestLink MCP server: 12 tools so agents can manage test cases</text></g><g class="row" style="animation-delay:3.40s">
+  <text x="170" y="242" class="txt">TestLink MCP server on npm: 12 tools, 700+ downloads</text></g><g class="row" style="animation-delay:3.40s">
   <text x="36" y="272" class="ok">✓</text>
   <text x="62" y="272" class="tag">ai      </text>
   <text x="150" y="272" class="dim">›</text>
@@ -52,6 +52,5 @@
   <text x="170" y="302" class="txt">daily flaky-test reports for 11 projects</text></g>
 <rect x="36" y="314" width="788" height="4" rx="2" fill="#1a1e38"/>
 <rect class="fill" x="36" y="314" width="788" height="4" rx="2" fill="#4ade80"/>
-<text x="36" y="346" class="sum" style="animation-delay:4.50s"><tspan class="pass">6 passed</tspan><tspan class="muted">  ·  2.5 years</tspan></text>
-<rect class="cursor" x="268" y="331" width="9" height="18" fill="#a78bfa"/>
+<text x="36" y="346" class="sum" style="animation-delay:4.50s"><tspan class="pass">6 passed</tspan><tspan class="muted">  ·  2.5 years </tspan><tspan class="cursor" fill="#a78bfa">▌</tspan></text>
 </svg>
