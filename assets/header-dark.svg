@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="170" viewBox="0 0 860 170" role="img" aria-label="Hritik Garg, AI-Driven SDET">
+<style>
+  .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 40px; font-weight: 700; fill: #e6e8f2; letter-spacing: -0.5px; }
+  .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #9aa3c2; }
+  .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; fill: #4ade80; }
+  .acc { fill: #a78bfa; }
+  .dot { animation: pulse 2.4s ease-in-out infinite; transform-origin: 48px 132px; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+</style>
+<rect x="1" y="1" width="858" height="168" rx="14" fill="#0b0d17" stroke="#252a4a"/>
+<text x="36" y="66" class="name">Hritik Garg</text>
+<text x="36" y="98" class="role">AI-Driven SDET · I break software, then write the tests that keep it fixed.</text>
+<rect x="36" y="118" width="232" height="28" rx="14" fill="none" stroke="#4ade80" stroke-opacity=".5"/>
+<circle class="dot" cx="54" cy="132" r="4.5" fill="#4ade80"/>
+<text x="68" y="137" class="pill">all checks passing</text>
+<g transform="translate(610,40)">
+  <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9aa3c2">stack</text>
+  <text x="0" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6e8f2">Playwright · k6</text>
+  <text x="0" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6e8f2">TypeScript · MCP</text>
+  <text x="0" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" class="acc">Claude Code</text>
+</g>
+</svg>
