@@ -51,7 +51,6 @@
 ## 📫 Connect with Me
 
 * 📧 Email: [13hritik@gmail.com](mailto:13hritik@gmail.com)
-* 📱 Contact: +91 9667539051
 * 💻 [GitHub](https://github.com/HritikG)
 
 ---
